@@ -4,6 +4,7 @@ import android.app.Activity;
 import android.app.Instrumentation;
 import android.content.Intent;
 import android.graphics.Rect;
+import android.os.SystemClock;
 import android.view.View;
 import android.view.inspector.WindowInspector;
 import android.widget.TextView;
@@ -13,6 +14,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4;
 import androidx.test.platform.app.InstrumentationRegistry;
 
 import java.util.ArrayList;
+import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.concurrent.atomic.AtomicReference;
 import org.junit.Test;
 import org.junit.runner.RunWith;
@@ -32,6 +34,29 @@ public class HelpTest {
         throw new AssertionError(title);
     }
 
+    // The main queue can be idle before Android gives the dialog focus.
+    // performClick() alone reports success even if the listener rejects the action.
+    private static void awaitButton(Instrumentation runner, int titleId) {
+        String title = runner.getTargetContext().getString(titleId);
+        AtomicBoolean ready = new AtomicBoolean();
+        long deadline = SystemClock.uptimeMillis() + 5000;
+        do {
+            runner.runOnMainSync(() -> {
+                TextView button = label(title);
+                if (!button.hasWindowFocus() || !button.isLaidOut() || !button.isEnabled()) return;
+                Rect bounds = new Rect();
+                button.getDrawingRect(bounds);
+                button.requestRectangleOnScreen(bounds, true);
+                Rect visible = new Rect();
+                ready.set(button.getLocalVisibleRect(visible) && visible.height() == button.getHeight()
+                    && visible.width() == button.getWidth());
+            });
+            if (ready.get()) return;
+            SystemClock.sleep(16);
+        } while (SystemClock.uptimeMillis() < deadline);
+        fail("Button did not become visible in the focused dialog: " + title);
+    }
+
     @Test public void localHelpOnlyOpensTheSelectedPageAfterConfirmation() {
         Instrumentation runner = InstrumentationRegistry.getInstrumentation();
         AtomicReference<Intent> opened = new AtomicReference<>();
@@ -46,7 +71,7 @@ public class HelpTest {
             try {
                 for (boolean donate : new boolean[]{false, true}) {
                     screen.onActivity(MainActivity::info);
-                    runner.waitForIdleSync();
+                    awaitButton(runner, donate ? R.string.hackpgh_donate : R.string.project_source);
                     screen.onActivity(host -> {
                         assertTrue(label("About Beebo").isAccessibilityHeading());
                         assertTrue(label("Support HackPGH").isAccessibilityHeading());
@@ -58,6 +83,7 @@ public class HelpTest {
                     });
                     runner.waitForIdleSync();
                     Intent intent = opened.getAndSet(null);
+                    assertNotNull("Expected the selected About link", intent);
                     assertEquals(Intent.ACTION_VIEW, intent.getAction());
                     assertEquals(donate ? "https://members.hackpgh.org/donate"
                         : "https://github.com/Digital-Disconnections-LTD/beebo-mobile", intent.getDataString());
@@ -66,12 +92,12 @@ public class HelpTest {
                 for (boolean support : new boolean[]{true, false}) {
                     for (boolean visit : new boolean[]{false, true}) {
                         screen.onActivity(MainActivity::info);
-                        runner.waitForIdleSync();
+                        awaitButton(runner, support ? R.string.app_support : R.string.privacy_policy);
                         screen.onActivity(host -> {
                             TextView choice = label(host.getString(support ? R.string.app_support : R.string.privacy_policy));
                             assertTrue(choice.performClick());
                         });
-                        runner.waitForIdleSync();
+                        awaitButton(runner, R.string.open_website);
                         screen.onActivity(host -> {
                             View root = label(host.getString(R.string.open_website)).getRootView();
                             String text = ((TextView) root.findViewById(android.R.id.message)).getText().toString();
@@ -90,6 +116,7 @@ public class HelpTest {
                         if (!visit) assertNull(opened.get());
                         else {
                             Intent intent = opened.getAndSet(null);
+                            assertNotNull("Expected the confirmed website", intent);
                             assertEquals(Intent.ACTION_VIEW, intent.getAction());
                             assertEquals("https://digitaldisconnections.com/apps/" + (support ? "support" : "privacy")
                                 + ".html#67-transcription", intent.getDataString());

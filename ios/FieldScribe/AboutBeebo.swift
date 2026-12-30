@@ -16,7 +16,7 @@ struct AboutBeebo: View {
                                 .font(.footnote).foregroundStyle(.secondary)
                         }
                     }
-                    Text("Your recordings, transcripts and notes stay on this iPhone. Beebo transcribes in airplane mode. There’s no account or model to download.")
+                    Text("Your recordings, transcripts and notes stay on this device. Beebo transcribes in airplane mode. There’s no account or model to download.")
                     Text("Tap a timestamp to listen again. Clean tidies the words. Undo Clean brings back the original wording and keeps your line edits.")
                 }
                 Section {
@@ -35,7 +35,7 @@ struct AboutBeebo: View {
                     }
                 }
                 Section("Made with") {
-                    Text("Whistle by Cactus Compute. Speech detection by Silero and nVAD. The model and the audio processing run here on your phone.")
+                    Text("Whistle by Cactus Compute. Speech detection by Silero and nVAD. The model and the audio processing run on this device.")
                     ForEach(["NOTICE", "APACHE-LICENSE", "SILERO-LICENSE"], id: \.self) { name in
                         if let url = Bundle.main.url(forResource: name, withExtension: "txt"),
                            let text = try? String(contentsOf: url, encoding: .utf8) {

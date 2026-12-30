@@ -54,6 +54,11 @@ final class BeeboFlowTests: XCTestCase {
         let about = app.buttons["about"]
         XCTAssertTrue(about.waitForExistence(timeout: 8))
         about.tap()
+        let local = app.staticTexts.matching(NSPredicate(
+            format: "label BEGINSWITH %@", "Your recordings, transcripts and notes stay on this device."
+        )).firstMatch
+        XCTAssertTrue(local.waitForExistence(timeout: 5))
+        capture("About this device")
         XCTAssertTrue(app.staticTexts["Support HackPGH"].waitForExistence(timeout: 5))
         let donate = app.buttons["Donate to HackPGH"]
         reveal(donate, in: app)

@@ -394,7 +394,7 @@ import SwiftUI
             try await Task.detached(priority: .userInitiated) { try batch.forget() }.value
             interruptedBatch = nil
         } catch {
-            message = "Couldn’t remove the unfinished import. Try again after unlocking your phone."
+            message = "Couldn’t remove the unfinished import. Try again after unlocking your device."
         }
     }
 
@@ -422,7 +422,7 @@ import SwiftUI
                 open(entry, openEditor: batch.total == 1)
             } catch is ImportBatch.Storage {
                 interruptedBatch = batch
-                message = "Import paused. Unlock your phone and check available space, then tap Continue."
+                message = "Import paused. Unlock your device and check available space, then tap Continue."
                 return
             } catch is CancellationError {
                 interruptedBatch = batch

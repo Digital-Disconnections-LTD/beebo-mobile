@@ -124,7 +124,7 @@ struct Editor: View {
                 journal.delete(entry)
             }
             Button("Cancel", role: .cancel) {}
-        } message: { Text("The recording, transcript and notes will be removed from this iPhone.") }
+        } message: { Text("The recording, transcript and notes will be removed from this device.") }
         .confirmationDialog("Replace this transcript?", isPresented: $replacing, titleVisibility: .visible) {
             Button(useQuietRetry ? "Try quieter speech" : "Transcribe again") {
                 if useQuietRetry { journal.tryQuietSpeech(entry.id) }
@@ -238,7 +238,7 @@ struct Editor: View {
 
     @ViewBuilder private var transcriptActions: some View {
         if journal.recognizing == entry.id {
-            ProgressView("Transcribing on this iPhone", value: journal.progress)
+            ProgressView("Transcribing on this device", value: journal.progress)
                 .accessibilityValue(journal.progress.formatted(.percent.precision(.fractionLength(0))))
             Button("Cancel transcription", systemImage: "stop.circle") { journal.cancel(entry.id) }
                 .frame(minHeight: 44)

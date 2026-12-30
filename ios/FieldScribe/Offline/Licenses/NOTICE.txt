@@ -1,0 +1,40 @@
+Beebo
+Copyright 2026 Digital Disconnections LTD
+Licensed under the Apache License, Version 2.0.
+
+The iPhone app adapts the offline engine and audio file reader in Beebo
+1.1 for Mac. It includes Whistle Core ML mixed CQ v2 weights and uses
+a CPU-only, three-beam decoder. See APACHE-LICENSE.txt for the license.
+https://github.com/Digital-Disconnections-LTD/beebo
+https://github.com/Digital-Disconnections-LTD/whistle-coreml
+https://huggingface.co/Xananthium/whistle-coreml
+
+Whistle Core ML
+Independent conversion and Swift examples by Digital Disconnections LTD, 2026.
+
+Whistle model and original weights by Cactus Compute, Inc.
+https://huggingface.co/Cactus-Compute/whistle/tree/88cb00eeb8928ddbcd410b491584f938ba030b07
+https://github.com/cactus-compute/cactus
+Distributed under the Apache License, Version 2.0. The original Whistle
+archive was converted to Core ML encoder and decoder programs. The original
+mixed CQ codes are retained in the CQ version. The other exports change
+storage precision or re-quantize selected weights. These are independent
+conversions. Cactus Compute has not endorsed the release.
+
+PyTorch port, tokenizer and weight mapping by mrfakename, Apache License 2.0
+https://huggingface.co/mrfakename/whistle-ONNX/tree/14fc92cb09ad5c271fe9a4ec4be70274790050d2/scripts
+The Swift front end and decoding logic follow that reference implementation.
+Conversion sources and evaluation credits are available in Whistle Core ML.
+
+The Digital Disconnections name and Beebo artwork identify the publisher.
+The Apache License does not grant trademark rights.
+
+Speech detection uses Silero VAD, Copyright (c) 2020-present Silero Team.
+The 16 kHz model and the source adapted to Swift are provided under the
+MIT license. See SILERO-LICENSE.txt for the full notice.
+https://github.com/snakers4/silero-vad/tree/446da2ad95fc90d67a3b12e12ea3f5410b9b3ec4
+
+Speech detection gain is adapted from nVAD, Copyright 2026 Grigori Kochanov.
+Apache License 2.0. The Swift adaptation computes a causal gain for Silero's
+32 ms frames and leaves transcription and playback samples unchanged.
+https://github.com/grikdotnet/nVAD/blob/0bf95490bb224e74394f31be42e72c306554ced10e17514acf5f22a126b51d98/src/gain.rs

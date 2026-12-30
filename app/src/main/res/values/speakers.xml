@@ -1,0 +1,25 @@
+<resources>
+    <string name="speaker">Speaker</string>
+    <string name="add_speaker_at">Add speaker at %1$s</string>
+    <string name="edit_speaker_at">Change speaker at %1$s, %2$s</string>
+    <string name="speaker_at">Speaker at %1$s</string>
+    <string name="speaker_at_compact">Speaker · %1$s</string>
+    <string name="speaker_hint">Name or role</string>
+    <string name="speaker_scope">This passage only.</string>
+    <string name="speaker_invalid">Use 1–48 visible characters.</string>
+    <string name="speaker_options">In this recording</string>
+    <string name="speaker_remove">Remove name</string>
+    <string name="speaker_save">Save</string>
+    <string name="replace_named">A new transcript will replace your edits and speaker names once it’s saved. Your notes won’t change.</string>
+    <string name="transcript_save_failed">Couldn’t save the transcript. Check available storage and try again.</string>
+    <string name="export_title">Export</string>
+    <string name="include_speakers">Include speaker names</string>
+    <string name="include_notes">Include my notes with text</string>
+    <string name="copy_text">Copy text</string>
+    <string name="share_text">Share text</string>
+    <string name="save_text">Save text (.txt)</string>
+    <string name="save_markdown">Save Markdown (.md)</string>
+    <string name="save_subrip">SubRip captions (.srt)</string>
+    <string name="save_webvtt">WebVTT captions (.vtt)</string>
+    <string name="share_audio">Share audio (.wav)</string>
+</resources>

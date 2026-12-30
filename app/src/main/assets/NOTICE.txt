@@ -1,0 +1,23 @@
+Speech recognition
+NVIDIA NeMo Conformer CTC Small
+stt_en_conformer_ctc_small by NVIDIA
+https://huggingface.co/nvidia/stt_en_conformer_ctc_small
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+The k2-fsa sherpa-onnx contributors exported the model to ONNX, added metadata and a token list, and applied dynamic per-channel 8-bit weight quantization. Beebo uses that model and token list unchanged. The export carries the Apache License 2.0.
+https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models
+sherpa-onnx-nemo-ctc-en-conformer-small.tar.bz2
+
+Inference
+ONNX Runtime Android 1.23.2 by Microsoft Corporation
+https://github.com/microsoft/onnxruntime/tree/v1.23.2
+MIT License. Additional third-party notices are included.
+
+Voice detection
+Silero VAD by Silero Team
+https://github.com/snakers4/silero-vad
+MIT License. The 16 kHz weights are unchanged.
+
+AndroidX Core by the Android Open Source Project
+Apache License 2.0

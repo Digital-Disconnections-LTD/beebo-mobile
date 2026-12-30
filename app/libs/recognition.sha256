@@ -1,0 +1,4 @@
+82048d1f462218adae4ba76477089ab0ba76093d84f733540066db1a8ba6b827  libs/onnxruntime-android-1.23.2.aar
+66cfde4ce0b6da9e1a4352e58f0c968f87da23070cf229c81ae0d520cddad2a2  src/main/assets/nemo/model.int8.onnx
+1adce7866285e6a4aac6208b120d5b8e4302b7cae5f2ae541c343097773fd988  src/main/assets/nemo/tokens.txt
+64cf7fecff23d5f1c4053940a94290b21959efae78b32b6e535f69758591797d  src/main/assets/silero_vad_16k.safetensors

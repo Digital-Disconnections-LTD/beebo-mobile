@@ -1,0 +1,3 @@
+---- MODULE MCJournal ----
+EXTENDS JournalClients
+====

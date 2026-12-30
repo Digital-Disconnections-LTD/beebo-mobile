@@ -1,0 +1,10 @@
+<resources>
+    <style name="Beebo" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#FFC72E</item>
+        <item name="android:colorControlActivated">#FFC72E</item>
+        <item name="android:windowBackground">#131216</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+</resources>

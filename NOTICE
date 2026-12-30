@@ -1,0 +1,29 @@
+Beebo for iPhone and Android
+Copyright 2026 Digital Disconnections LTD
+
+Digital Disconnections' original source code is licensed under the
+Apache License, Version 2.0. See LICENSE. The Digital Disconnections
+and Beebo names, mascot and icons identify the publisher. The license
+does not grant rights to use our trademarks.
+
+Third-party software and model weights retain their own terms.
+See THIRD_PARTY.md and preserve the notices distributed with the apps.
+
+Android
+  NVIDIA NeMo English Conformer CTC Small, CC BY 4.0. The k2-fsa
+  sherpa-onnx contributors converted the model to ONNX, added a token
+  list and metadata and applied dynamic per-channel 8-bit quantization.
+  Microsoft ONNX Runtime for Android 1.23.2, MIT and included notices.
+  AndroidX Core, Android Open Source Project, Apache License 2.0.
+  See app/src/main/assets/NOTICE.txt and the accompanying licenses.
+
+iPhone
+  Whistle by Cactus Compute, Inc., the PyTorch port by mrfakename,
+  the independent Whistle Core ML conversion by Digital Disconnections
+  and the adapted nVAD gain algorithm by Grigori Kochanov, Apache 2.0.
+  See ios/FieldScribe/Offline/Licenses/NOTICE.txt for modification
+  details, credits and upstream sources.
+
+Both platforms
+  Silero VAD, Copyright (c) 2020-present Silero Team, MIT.
+  Both apps include the MIT license and attribution in their resources.

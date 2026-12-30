@@ -1,0 +1,15 @@
+<resources>
+    <string name="playback_time">%1$s / %2$s</string>
+    <string name="info_description">Info, privacy policy and app support</string>
+    <string name="about_title">About Beebo</string>
+    <string name="privacy_summary">Beebo uses the microphone to record and transcribes speech offline. It keeps your recordings, transcripts and notes on this device.\n\nText you copy goes to the clipboard. Files you export or share go to the destination you choose. Deleting a note in Beebo won’t remove those copies.\n\nPrivacy questions?\nsupport@digitaldisconnections.com</string>
+    <string name="privacy_policy">Privacy policy</string>
+    <string name="app_support">App support</string>
+    <string name="import_guide">Try M4A (AAC), MP3 or WAV (PCM) up to 2 hours and 512 MB per file.</string>
+    <string name="first_import">Import English audio for offline transcription. %1$s</string>
+    <string name="support_summary">Tap Record and allow microphone access. Keep Beebo open. If recording stops, tap Record in the notebook to start a new note.\n\nTap Import to choose a local recording. Beebo transcribes English offline. %1$s</string>
+    <string name="open_website">Open site</string>
+    <string name="browser_unavailable">Couldn’t open the browser</string>
+    <string name="policy_url" translatable="false">https://digitaldisconnections.com/apps/privacy.html#67-transcription</string>
+    <string name="support_url" translatable="false">https://digitaldisconnections.com/apps/support.html#67-transcription</string>
+</resources>

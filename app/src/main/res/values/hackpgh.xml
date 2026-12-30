@@ -1,0 +1,12 @@
+<resources>
+    <string name="hackpgh_title">Support HackPGH</string>
+    <string name="hackpgh_body">Beebo is an open-source project from Digital Disconnections. We built it to support HackPGH, a makerspace in Pittsburgh.\n\nAt HackPGH, neighbors can learn to weld, use a laser cutter or try 3D printing without buying their own equipment.\n\nIf you can, please consider a small donation.</string>
+    <string name="hackpgh_donate">Donate to HackPGH</string>
+    <string name="hackpgh_url" translatable="false">https://members.hackpgh.org/donate</string>
+    <string name="project_source">View source on GitHub</string>
+    <string name="project_url" translatable="false">https://github.com/Digital-Disconnections-LTD/beebo-mobile</string>
+    <string name="credits">Credits &amp; licenses</string>
+    <string name="about_close">Close</string>
+    <string name="reminder_later">Not Now</string>
+    <string name="reminder_stop">Don’t Ask Again</string>
+</resources>

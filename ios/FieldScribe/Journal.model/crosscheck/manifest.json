@@ -1,0 +1,37 @@
+{
+  "files": [
+    "FieldScribe/Entry.swift",
+    "FieldScribe/ImportBatch.swift",
+    "FieldScribe/Journal.model/Journal.tla",
+    "FieldScribe/Journal.model/crosscheck/BatchHost.swift",
+    "FieldScribe/Journal.model/crosscheck/Host.swift",
+    "FieldScribe/Journal.model/crosscheck/Observe.cfg",
+    "FieldScribe/Journal.model/crosscheck/Observe.tla",
+    "FieldScribe/Journal.model/crosscheck/RecoveryHost.swift",
+    "FieldScribe/Journal.model/crosscheck/cases.py",
+    "FieldScribe/Journal.model/crosscheck/replay.py",
+    "FieldScribe/Journal.swift",
+    "FieldScribe/Offline/AudioFileReader.swift",
+    "FieldScribe/Offline/OfflineSpeech.swift",
+    "FieldScribe/Offline/SileroVAD.swift",
+    "FieldScribe/Offline/SpeechGate.swift",
+    "FieldScribe/Offline/Whistle.swift",
+    "FieldScribe/Offline/WhistleAudio.swift",
+    "FieldScribe/RecordingFile.swift",
+    "FieldScribe/TextTools.swift",
+    "FieldScribe/TranscriptFormat.swift",
+    "FieldScribe/TranscriptSelection.swift",
+    "Tests/RecordingDouble.swift"
+  ],
+  "replay": [
+    "python3",
+    "-B",
+    "replay.py"
+  ],
+  "coverage": [
+    "python3",
+    "-B",
+    "replay.py",
+    "--coverage"
+  ]
+}

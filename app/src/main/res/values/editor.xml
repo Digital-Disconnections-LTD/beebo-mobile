@@ -1,0 +1,4 @@
+<resources>
+    <string name="restore_compact">Restore</string>
+    <string name="restore_description">Restore recognized words</string>
+</resources>

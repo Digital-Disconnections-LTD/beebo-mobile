@@ -1,0 +1,15 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+  <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+  <application android:name=".BeeboApp" android:enableOnBackInvokedCallback="false" android:dataExtractionRules="@xml/extraction" android:allowBackup="false" android:fullBackupContent="false" android:theme="@style/Beebo" android:label="Beebo" android:icon="@mipmap/ic_launcher">
+    <provider android:name="androidx.core.content.FileProvider" android:authorities="com.digitaldisconnections.fieldscribe.audio" android:exported="false" android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/audio"/>
+    </provider>
+    <activity android:name=".MainActivity" android:windowSoftInputMode="adjustResize" android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN"/>
+        <category android:name="android.intent.category.LAUNCHER"/>
+      </intent-filter>
+    </activity>
+  </application>
+</manifest>

@@ -27,10 +27,10 @@ struct AboutBeebo: View {
                 }
                 Section("Privacy and help") {
                     Text("Sharing the transcript leaves your notes out. Choose the option with notes to include them. Audio has its own share button.")
-                    if let link = URL(string: "https://digitaldisconnections.com/apps/privacy.html#67-transcription") {
+                    if let link = URL(string: "https://digitaldisconnections.com/apps/privacy.html#beebo") {
                         Link("Privacy policy", destination: link)
                     }
-                    if let link = URL(string: "https://digitaldisconnections.com/apps/support.html#67-transcription") {
+                    if let link = URL(string: "https://digitaldisconnections.com/apps/support.html#beebo") {
                         Link("Get help", destination: link)
                     }
                 }

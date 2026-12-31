@@ -209,7 +209,7 @@ struct Entry: Identifiable, Codable, Equatable, Sendable {
         return true
     }
 
-    // 67 Transcription used the provider's suffix verbatim. A local note
+    // Earlier versions used the provider's suffix verbatim. A local note
     // with a safe, older name can still be opened and edited. New recording
     // reservations and imports continue to use validExtension.
     private var hasLegacyCompanionName: Bool {

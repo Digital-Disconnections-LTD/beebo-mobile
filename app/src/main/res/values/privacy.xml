@@ -10,6 +10,6 @@
     <string name="support_summary">Tap Record and allow microphone access. Keep Beebo open. If recording stops, tap Record in the notebook to start a new note.\n\nTap Import to choose a local recording. Beebo transcribes English offline. %1$s</string>
     <string name="open_website">Open site</string>
     <string name="browser_unavailable">Couldn’t open the browser</string>
-    <string name="policy_url" translatable="false">https://digitaldisconnections.com/apps/privacy.html#67-transcription</string>
-    <string name="support_url" translatable="false">https://digitaldisconnections.com/apps/support.html#67-transcription</string>
+    <string name="policy_url" translatable="false">https://digitaldisconnections.com/apps/privacy.html#beebo</string>
+    <string name="support_url" translatable="false">https://digitaldisconnections.com/apps/support.html#beebo</string>
 </resources>

@@ -119,7 +119,7 @@ public class HelpTest {
                             assertNotNull("Expected the confirmed website", intent);
                             assertEquals(Intent.ACTION_VIEW, intent.getAction());
                             assertEquals("https://digitaldisconnections.com/apps/" + (support ? "support" : "privacy")
-                                + ".html#67-transcription", intent.getDataString());
+                                + ".html#beebo", intent.getDataString());
                         }
                     }
                 }

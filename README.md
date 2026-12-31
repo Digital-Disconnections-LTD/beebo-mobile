@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Docs/Beebo-Riverwalk.webp" width="100%" alt="Beebo on the Pittsburgh riverwalk, recording a voice note against the sunset.">
+  <a href="https://digitaldisconnections.com/beebo"><img src="Docs/Beebo-Riverwalk.webp" width="100%" alt="Beebo on the Pittsburgh riverwalk, recording a voice note against the sunset."></a>
 </p>
 
 <h1 align="center">Offline voice notes for iPhone and Android</h1>
@@ -98,4 +98,4 @@ Try an interruption, a silent recording or a batch with one bad file. [Run the c
 
 Digital Disconnections publishes the code under [Apache 2.0](LICENSE). The original FieldScribe project and package names preserve update compatibility.
 
-[Models and licenses](THIRD_PARTY.md) · [Notices](NOTICE) · [Artwork](Docs/Artwork.md) · [Help](https://digitaldisconnections.com/apps/support.html#67-transcription)
+[Models and licenses](THIRD_PARTY.md) · [Notices](NOTICE) · [Artwork](Docs/Artwork.md) · [Help](https://digitaldisconnections.com/apps/support.html#beebo)
